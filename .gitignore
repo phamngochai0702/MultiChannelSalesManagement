@@ -1,0 +1,15 @@
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+
+# Local database exports, backups, and logs
+*.dump
+*.log
+*.sql.gz
+*.tmp
+*.bak
+
+# Operating-system files
+.DS_Store
+Thumbs.db
